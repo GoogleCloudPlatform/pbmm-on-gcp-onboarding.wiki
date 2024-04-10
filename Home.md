@@ -1,2 +1,4 @@
 # Documentation
-- see also the alternative Kubernetes Config Controller based Landing Zone V2 https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/wiki
+- [Architecture](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/Architecture)
+- [Design Issues](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/DesignIssues)
+- [DevOps](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/DevOps)
