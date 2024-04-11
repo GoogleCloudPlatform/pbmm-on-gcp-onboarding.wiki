@@ -22,5 +22,14 @@ terraform_1.6.6_linux_amd64.zip     100%[=======================================
 
 michael@cloudshell:~ (tef-oldev)$ unzip terraform_1.6.6_linux_amd64.zip 
 Archive:  terraform_1.6.6_linux_amd64.zip
-  inflating: terraform    
+  inflating: terraform 
+michael@cloudshell:~ (tef-oldev)$ which terraform
+/usr/bin/terraform
+michael@cloudshell:~ (tef-oldev)$ sudo cp terraform /usr/bin
+michael@cloudshell:~ (tef-oldev)$ sudo chmod 777 /usr/bin/terraform 
+michael@cloudshell:~ (tef-oldev)$ terraform --version
+Terraform v1.6.6
+on linux_amd64
+Your version of Terraform is out of date! The latest version
+is 1.8.0. You can update by downloading from https://www.terraform.io/downloads.html   
 ```
