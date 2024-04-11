@@ -3,6 +3,24 @@
 ## TEF Install Procedure
 ### Existing Organization
 
+### Check IAM roles on super admin
+
+### Add project services
+```
+michael@cloudshell:~/tef-oldev$ gcloud config set project tef-oldev
+Updated property [core/project].
+michael@cloudshell:~/tef-oldev (tef-oldev)$ mkdir github
+michael@cloudshell:~/tef-oldev (tef-oldev)$ cd github/
+michael@cloudshell:~/tef-oldev/github (tef-oldev)$ git clone https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding.git
+michael@cloudshell:~/tef-oldev/github (tef-oldev)$ gcloud services enable cloudresourcemanager.googleapis.com
+michael@cloudshell:~/tef-oldev/github (tef-oldev)$ gcloud services enable cloudbilling.googleapis.com
+michael@cloudshell:~/tef-oldev/github (tef-oldev)$ gcloud services enable iam.googleapis.com
+    gcloud services enable cloudkms.googleapis.com
+michael@cloudshell:~/tef-oldev/github (tef-oldev)$ gcloud services enable servicenetworking.googleapis.com
+michael@cloudshell:~/tef-oldev/github (tef-oldev)$ gcloud services enable cloudidentity.googleapis.com
+
+```
+
 ### Terraform downgrade
 From 1.7.5 to 1.6.6
 https://releases.hashicorp.com/terraform/1.6.6/
