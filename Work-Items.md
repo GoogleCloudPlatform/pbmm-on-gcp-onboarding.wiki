@@ -8,8 +8,8 @@
 - Hardcoding - Marian
 - ADO Integration, (cloud shell testing as well) - Youssef
 - Fortigate Overlay - shared
-- Architecture reverse engineering
-- Automation/documentation
+- Architecture reverse engineering - shared
+- Automation/documentation - shared
 - PBMM security review/evidence
 - Port over org policies from KCC LZ V2 (check sec controls mappings) - review list
 - - https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/tree/main/solutions/core-landing-zone/org/org-policies
