@@ -8,6 +8,10 @@
 - Hardcoding - Marian
 - ADO Integration, (cloud shell testing as well) - Youssef
 - Fortigate Overlay - shared
+- - see https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/345
+- - https://github.com/40net-cloud/fortinet-gcp-solutions/tree/master/FortiGate
+- - https://github.com/fortinet/fortigate-tutorial-gcp/tree/main/terraform
+
 - Architecture reverse engineering - shared
 - Automation/documentation - shared
 - French Documentation - either on-the-fly paired EN/FR or on demand - TBD
