@@ -52,6 +52,27 @@ Your version of Terraform is out of date! The latest version
 is 1.8.0. You can update by downloading from https://www.terraform.io/downloads.html   
 ```
 
+### Terraform Downgrade on demand per cloud shell session
+```
+michael@cloudshell:~/tef-olxyz/github/gcp-projects (tef-olxyz)$ terraform --version
+Terraform v1.7.5
+on linux_amd64
+
+Your version of Terraform is out of date! The latest version
+is 1.8.0. You can update by downloading from https://www.terraform.io/downloads.html
+michael@cloudshell:~/tef-olxyz/github/gcp-projects (tef-olxyz)$ ls ../../
+github  README.md  terraform  terraform_1.3.10_linux_amd64.zip
+michael@cloudshell:~/tef-olxyz/github/gcp-projects (tef-olxyz)$ 
+michael@cloudshell:~/tef-olxyz/github/gcp-projects (tef-olxyz)$ which terraform
+/usr/bin/terraform
+michael@cloudshell:~/tef-olxyz/github/gcp-projects (tef-olxyz)$ sudo cp ../../terraform /usr/bin/terraform 
+michael@cloudshell:~/tef-olxyz/github/gcp-projects (tef-olxyz)$ terraform --version
+Terraform v1.3.10
+on linux_amd64
+
+Your version of Terraform is out of date! The latest version
+is 1.8.0. You can update by downloading from https://www.terraform.io/downloads.html
+```
 
 
 ## No terraform output - check statefile or proper directory
