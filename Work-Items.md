@@ -1,6 +1,16 @@
-## Work Items
-- PBR routing - 
-- Fortigate Overlay - shared
+## Work Items - In priority
+20240415
+- PBR routing - if via TF - need v 1.6 upgrade on the CB (DockerFile upgrade) - not required for local TF
+- PBR routing - if via sh - no TF 1.3 upgrade
+- prep VPCs for Fortigates
+- localization(no cloud build - run TF locally) - done
+- localization(terraform registry - version snapshots) - deferred - in progress via py script
 - Hardcoding - Marian
-- ADO Integration - Youssef
-- 
+- ADO Integration, (cloud shell testing as well) - Youssef
+- Fortigate Overlay - shared
+- Architecture reverse engineering
+- Automation/documentation
+- PBMM security review/evidence
+- Port over org policies from KCC LZ V2 (check sec controls mappings) - review list
+- - https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/tree/main/solutions/core-landing-zone/org/org-policies
+- - https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/core-landing-zone/org/org-policies/compute-restrict-vpc-peering.yaml#L36C1-L36C37 
