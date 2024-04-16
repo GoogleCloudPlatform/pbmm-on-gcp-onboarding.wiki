@@ -27,6 +27,6 @@ https://github.com/terraform-google-modules/terraform-example-foundation/issues/
 - - see fork for reference https://github.com/CloudLandingZone/terraform-example-foundation/compare/master...terraform-google-modules%3Aterraform-example-foundation%3Amaster
 
 ## To Triage
-1 - Multi-tenant is alluded to - half the changes to allow folder/per-dev-deploy are already done
-2 - Functional tests for each component - will need to add golang testing modules for fortigates
-3 - Validation: performance and load testing - we don’t really have a framework for integration (full LZ) load balancing but can test this easily with a canary workload in one of the BU projects off 4-projects
+- 1 - Multi-tenant is alluded to - half the changes to allow folder/per-dev-deploy are already done
+- 2 - Functional tests for each component - will need to add golang testing modules for fortigates
+- 3 - Validation: performance and load testing - we don’t really have a framework for integration (full LZ) load balancing but can test this easily with a canary workload in one of the BU projects off 4-projects
