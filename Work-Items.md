@@ -1,4 +1,5 @@
 Tracking issue is https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/388
+
 ## Work Items - In priority
 Review original list in 
 https://github.com/terraform-google-modules/terraform-example-foundation/issues/1133
@@ -13,6 +14,7 @@ https://github.com/terraform-google-modules/terraform-example-foundation/issues/
 - Hardcoding - Marian
 - ADO Integration, (cloud shell testing as well) - Youssef
 - Fortigate Overlay - shared
+- - see https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/389
 - - see https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/345
 - - https://github.com/40net-cloud/fortinet-gcp-solutions/tree/master/FortiGate
 - - https://github.com/fortinet/fortigate-tutorial-gcp/tree/main/terraform
