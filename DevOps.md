@@ -96,3 +96,13 @@ cloud_build_peered_network_id = "projects/prj-b-cicd-82vv/global/networks/vpc-b-
 cloud_build_private_worker_pool_id = "projects/prj-b-cicd-82vv/locations/us-central1/workerPools/private-pool-yqvb"
 cloud_build_worker_peered_ip_range = "192.168.0.0/24"
 ```
+
+## FAQ
+### Concurrent operations quota exceeded during terraform apply
+In this case in 4-projects production apply
+
+see https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/391
+retry fixes the API quota CONCURRENT_OPERATIONS_QUOTA_EXCEEDED issue - wait 60 min - now we see all shared VPCs for business units
+<img width="1443" alt="Screenshot 2024-04-16 at 16 23 01" src="https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/assets/24765473/9f9ab292-cec4-4ccc-9c8e-ad01073489b3">
+
+<img width="1072" alt="Screenshot 2024-04-16 at 16 20 57" src="https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/assets/24765473/ed89124f-bc2d-4f1e-bc90-6b837e30c148">
