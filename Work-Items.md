@@ -1,4 +1,8 @@
 ## Work Items - In priority
+Review original list in 
+https://github.com/terraform-google-modules/terraform-example-foundation/issues/1133
+https://github.com/terraform-google-modules/terraform-example-foundation/issues/1183
+
 20240415
 - PBR routing - if via TF - need v 1.6 upgrade on the CB (DockerFile upgrade) - not required for local TF
 - PBR routing - if via sh - no TF 1.3 upgrade
