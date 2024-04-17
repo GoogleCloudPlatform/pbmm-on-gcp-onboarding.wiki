@@ -3,9 +3,9 @@ The Public Sector Secure PBMM Landing Zone is a collection of modules that is a 
 
 see https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/Asset-Inventory
 
-## High Level Diagram
+## High Level Diagram - Default
 
-## Low Level Diagram
+## Low Level Diagram - Default
 
 follow
 ```
@@ -57,3 +57,9 @@ run.Revision,1
 run.Service,1
 workflows.Workflow,1
 ```
+
+## Architecture Extensions and Customization
+
+### Fortinet NGFW
+
+### Google Cloud NGFW
