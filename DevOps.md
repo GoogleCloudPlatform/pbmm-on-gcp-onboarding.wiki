@@ -1,6 +1,7 @@
 # DevOps Procedures
 
 ## TEF Install Procedure
+- follow end to end procedure from 0 to 5 in https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/360
 ### Existing Organization
 
 ### Check IAM roles on super admin
