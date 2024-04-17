@@ -3,7 +3,16 @@ The Public Sector Secure PBMM Landing Zone is a collection of modules that is a 
 
 see https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/Asset-Inventory
 
+## Microsegmentation
+There are two classifications in the LZ - restricted and base.
+There are three environments - development, non-production, production.
+
 ## High Level Diagram - Default
+### High Level Diagram - Development environment only
+<img width="1136" alt="Screenshot 2024-04-17 at 12 15 17" src="https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/assets/24765473/8e86d955-ac15-49e8-b619-8c424a21c0bf">
+
+
+### High Level Diagram - All dev/nonprod/prod environments
 
 ## Low Level Diagram - Default
 
