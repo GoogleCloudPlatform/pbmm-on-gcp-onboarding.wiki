@@ -1,7 +1,57 @@
-## Architecture
-The PBMM Landing Zone is a collection of packages that together deploy a core landing zone along with 1 or more client landing zones around a shared VPC and service projects.
+# Architecture
+The Public Sector Secure PBMM Landing Zone is a collection of modules that is a copy of the Terraform Example Foundation that together deploys a configurable set of production, non-production and development Shared VPCs around 1 or more business units.
 
-Branch
+## High Level Diagram
 
-![image](https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/63f61504-8cdb-4409-ac7e-271673689478)
+## Low Level Diagram
 
+follow
+```
+serviceusage.Service,559
+compute.Route,141
+iam.ServiceAccount,108
+logging.LogSink,78
+logging.LogBucket,75
+cloudbilling.ProjectBillingInfo,51
+cloudresourcemanager.Project,51
+compute.Project,49
+compute.Subnetwork,39
+compute.Address,38
+dns.ManagedZone,33
+storage.Bucket,29
+orgpolicy.Policy,19
+cloudbuild.BuildTrigger,15
+compute.FirewallPolicy,15
+compute.Network,14
+compute.Router,12
+cloudresourcemanager.Folder,11
+dns.Policy,10
+compute.ForwardingRule,8
+iam.ServiceAccountKey,8
+servicedirectory.Endpoint,8
+servicedirectory.Namespace,8
+servicedirectory.Service,8
+identity.ServicePerimeter,7
+cloudkms.CryptoKey,6
+cloudkms.CryptoKeyVersion,6
+cloudkms.KeyRing,6
+cloudresourcemanager.TagValue,4
+identity.AccessLevel,4
+artifactregistry.DockerImage,3
+pubsub.Subscription,3
+pubsub.Topic,3
+artifactregistry.Repository,2
+bigquery.Dataset,2
+bigquery.Table,1
+cloudbilling.BillingAccount,1
+cloudbuild.WorkerPool,1
+cloudfunctions.Function,1
+cloudresourcemanager.Organization,1
+cloudresourcemanager.TagKey,1
+compute.Firewall,1
+eventarc.Trigger,1
+identity.AccessPolicy,1
+run.Revision,1
+run.Service,1
+workflows.Workflow,1
+```
