@@ -1,5 +1,16 @@
 # Asset Inventory
+
+
+
 20240416: Deployed as-is until 4-projects : common + production + development
+
+## CSR
+<img width="1466" alt="Screenshot 2024-04-17 at 13 29 23" src="https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/assets/24765473/1f90e017-f462-4a41-82c1-7d32c536c325">
+
+## Cloud Build
+<img width="1456" alt="Screenshot 2024-04-17 at 13 29 04" src="https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/assets/24765473/aec0a4a2-9079-4233-bbd8-708dfdae26b5">
+
+
 
 ## serviceusage.Service,559
 
