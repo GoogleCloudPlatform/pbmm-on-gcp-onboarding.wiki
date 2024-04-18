@@ -73,5 +73,3 @@ workflows.Workflow,1
 
 ### Google Cloud NGFW
 
-## Prep for Lucidchart
-<img width="623" alt="Screenshot 2024-04-16 at 23 24 52" src="https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/assets/24765473/61c33fc0-f195-4ab2-a9ad-1d12e37bc1dd">
