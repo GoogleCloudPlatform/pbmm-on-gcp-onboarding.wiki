@@ -7,8 +7,19 @@ see https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/Asset-Inv
 There are two classifications in the LZ - restricted and base.
 There are three environments - development, non-production, production.
 
+
 ## High Level Diagram - Default 3-networks-hub-and-spoke
-This diagram is 3-netowrk-hub-and-spoke centered - not 3-dual-svpc
+
+This diagram is [3-netoworks-hub-and-spoke](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/tree/main/3-networks-hub-and-spoke) centered - not [3-dual-svpc](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/tree/main/3-networks-dual-svpc)
+
+### Architecture example around hub-spoke pattern
+Options set are
+- CSR and Cloud Build
+- default 0-bootstrap
+- default 1-org
+- default 2-environments
+- specific 3-networks-hub-and-spoke
+- default 4-projects
 ### High Level Diagram - Development environment only
 <img width="1136" alt="Screenshot 2024-04-17 at 12 15 17" src="https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/assets/24765473/8e86d955-ac15-49e8-b619-8c424a21c0bf">
 
