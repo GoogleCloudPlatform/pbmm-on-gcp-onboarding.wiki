@@ -4,24 +4,6 @@ The Public Sector Secure PBMM Landing Zone is a collection of modules that is a 
 - https://cloud.google.com/architecture/security-foundations/printable
 - https://github.com/terraform-google-modules/terraform-example-foundation
 
-## Repositories Structure
-- CFT provides modules as copies to terraform-google-modules
-- terraform-example-foundation references terraform-google-modules
-- terraform executable references google-provider
-
-```mermaid
-graph LR;
-    style Repos V3 fill:#44f,stroke:#f66,stroke-width:2px,color:#fff,stroke-dasharray: 5 5
-    %% mapped and documented
-    cloud-foundation-toolkit-->terraform-google-modules
-    terraform-example-foundation-->terraform-google-modules
-    pbmm-on-gcp-onboarding-->terraform-example-foundation
-    terraform-->google-provider
-
-```
-[mermaid - diagrams as code](https://mermaid-js.github.io/mermaid/#/flowchart?id=graph)
-
-
 ## Links
 
 ## Inventory
@@ -29,7 +11,7 @@ see https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/Asset-Inv
 
 ## Dependencies
 
-## Microsegmentation
+## Micro-segmentation
 There are two classifications in the LZ - restricted and base.
 There are three environments - development, non-production, production.
 There are two networking models - dual svpc (isolated environments) or hub-and-spoke (shared environments through NVA vms in the hub)
@@ -56,6 +38,7 @@ Options set are
 ### High Level Diagram - All dev/nonprod/prod environments
 
 ## Low Level Diagram - Default
+
 
 follow
 ```
@@ -109,6 +92,25 @@ workflows.Workflow,1
 ```
 
 ## Architecture Extensions and Customization
+
+
+## Repositories Structure
+- CFT provides modules as copies to terraform-google-modules
+- terraform-example-foundation references terraform-google-modules
+- terraform executable references google-provider
+
+```mermaid
+graph LR;
+    style Repos V3 fill:#44f,stroke:#f66,stroke-width:2px,color:#fff,stroke-dasharray: 5 5
+    %% mapped and documented
+    cloud-foundation-toolkit-->terraform-google-modules
+    terraform-example-foundation-->terraform-google-modules
+    pbmm-on-gcp-onboarding-->terraform-example-foundation
+    terraform-->google-provider
+
+```
+[mermaid - diagrams as code](https://mermaid-js.github.io/mermaid/#/flowchart?id=graph)
+
 
 ### Fortinet NGFW
 - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/389
