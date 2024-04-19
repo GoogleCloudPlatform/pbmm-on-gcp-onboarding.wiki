@@ -1,5 +1,6 @@
 Tracking issue is [388](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/388)
 
+- Rename repo to terraform-google-pubsec-foundation
 ## Work Items - In priority
 Review original list in 
 https://github.com/terraform-google-modules/terraform-example-foundation/issues/1133
