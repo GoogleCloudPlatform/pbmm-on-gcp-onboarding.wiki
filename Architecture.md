@@ -111,6 +111,8 @@ workflows.Workflow,1
 ## Architecture Extensions and Customization
 
 ### Fortinet NGFW
+- https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/389
 
 ### Google Cloud NGFW
-
+- https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/396
+- Video on Google NGFW from Ryan https://www.youtube.com/watch?v=OCqnf2E6zn0
