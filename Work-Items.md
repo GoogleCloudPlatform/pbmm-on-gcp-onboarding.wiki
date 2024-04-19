@@ -1,4 +1,4 @@
-Tracking issue is https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/388
+Tracking issue is [388](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/388)
 
 ## Work Items - In priority
 Review original list in 
@@ -6,7 +6,11 @@ https://github.com/terraform-google-modules/terraform-example-foundation/issues/
 https://github.com/terraform-google-modules/terraform-example-foundation/issues/1183
 
 20240415
-- PBR routing - if via TF - need v 1.6 upgrade on the CB (DockerFile upgrade) - not required for local TF
+- PBR routing - if via Terraform - we need a Teraform 1.6.later upgrade on the CB (DockerFile upgrade) - not required for local TF
+https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/blob/main/0-bootstrap/Dockerfile#L18
+```
+ARG TERRAFORM_VERSION=1.3.0
+```
 - PBR routing - if via sh - no TF 1.3 upgrade
 - prep VPCs for Fortigates
 - localization(no cloud build - run TF locally) - done
