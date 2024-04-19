@@ -2,6 +2,23 @@
 Tracking Issue [377](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/377)
 The Public Sector Secure PBMM Landing Zone is a collection of modules that is a copy of the Terraform Example Foundation that together deploys a configurable set of production, non-production and development Shared VPCs around 1 or more business units.
 
+## Repositories Structure
+- CFT provides modules as copies to terraform-google-modules
+- terraform-example-foundation references terraform-google-modules
+- terraform executable references google-provider
+
+```mermaid
+graph LR;
+    style Repos V3 fill:#44f,stroke:#f66,stroke-width:2px,color:#fff,stroke-dasharray: 5 5
+    %% mapped and documented
+    cloud-foundation-toolkit-->terraform-google-modules
+    terraform-example-foundation-->terraform-google-modules
+    pbmm-on-gcp-onboarding-->terraform-example-foundation
+    terraform-->google-provider
+
+```
+[mermaid - diagrams as code](https://mermaid-js.github.io/mermaid/#/flowchart?id=graph)
+
 
 ## Links
 
