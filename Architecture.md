@@ -1,6 +1,8 @@
 # Architecture
 Tracking Issue [377](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/377)
-The Public Sector Secure PBMM Landing Zone is a collection of modules that is a copy of the Terraform Example Foundation that together deploys a configurable set of production, non-production and development Shared VPCs around 1 or more business units.
+The Public Sector Secure PBMM Landing Zone is a collection of modules that is a copy of the Security Foundations Blueprint - Terraform Example Foundation that together deploys a configurable set of production, non-production and development Shared VPCs around 1 or more business units.
+- https://cloud.google.com/architecture/security-foundations/printable
+- https://github.com/terraform-google-modules/terraform-example-foundation
 
 ## Repositories Structure
 - CFT provides modules as copies to terraform-google-modules
@@ -30,11 +32,14 @@ see https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/Asset-Inv
 ## Microsegmentation
 There are two classifications in the LZ - restricted and base.
 There are three environments - development, non-production, production.
+There are two networking models - dual svpc (isolated environments) or hub-and-spoke (shared environments through NVA vms in the hub)
+
 
 
 ## High Level Diagram - Default 3-networks-hub-and-spoke
 
 This diagram is [3-netoworks-hub-and-spoke](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/tree/main/3-networks-hub-and-spoke) centered - not [3-dual-svpc](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/tree/main/3-networks-dual-svpc)
+At this point we will manage east-west traffic through the ngfw in the hub.
 
 ### Architecture example around hub-spoke pattern
 Options set are
