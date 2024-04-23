@@ -4,7 +4,9 @@ The Public Sector Secure PBMM Landing Zone is a collection of modules that is a 
 - https://cloud.google.com/architecture/security-foundations/printable
 - https://github.com/terraform-google-modules/terraform-example-foundation
 
-## Links
+## Design Considerations
+We are moving with the Hub and Spoke model with network appliances. See the following architectural review page https://cloud.google.com/architecture/landing-zones/decide-network-design#option-2, also see the TEF architecture page on [3-networks-hub-and-spoke](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/tree/main/3-networks-hub-and-spoke) via https://cloud.google.com/architecture/security-foundations/printable#hub-spoke-network-topology
+
 
 ## Inventory
 see https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/Asset-Inventory
