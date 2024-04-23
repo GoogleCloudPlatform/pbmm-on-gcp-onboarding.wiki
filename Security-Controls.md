@@ -2,3 +2,4 @@ see https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/wiki/Secur
 
 # Links
 - https://cloud.google.com/architecture/fedramp-implementation-guide
+- https://cloud.google.com/blog/products/identity-security/introducing-google-cloud-firewall-plus-with-intrusion-prevention
