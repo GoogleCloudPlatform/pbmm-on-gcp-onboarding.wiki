@@ -27,6 +27,7 @@ ARG TERRAFORM_VERSION=1.3.0
 - - https://github.com/fortinet/fortigate-tutorial-gcp/tree/main/terraform
 
 - Architecture reverse engineering - shared
+- - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/Architecture
 - Automation/documentation - shared
 - French Documentation - either on-the-fly paired EN/FR or on demand - TBD
 - PBMM security review/evidence
