@@ -18,7 +18,8 @@ ARG TERRAFORM_VERSION=1.3.0
 - localization(no cloud build - run TF locally) - done
 - localization(terraform registry - version snapshots) - deferred - in progress via py script
 - Hardcoding - Marian
-- ADO Integration, (cloud shell testing as well) - Youssef
+- ADO Integration, (cloud shell testing as well) - Youssef / Michael
+- - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/399
 - Fortigate Overlay - shared
 - - see https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/389
 - - see https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/345
