@@ -108,6 +108,7 @@ cloud_build_worker_peered_ip_range = "192.168.0.0/24"
 - Get a Microsoft account
 - Get an Azure account
 - Get an ADO account
+- - https://learn.microsoft.com/en-us/azure/devops/organizations/billing/overview?view=azure-devops
 
 
 ## FAQ
