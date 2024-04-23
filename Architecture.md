@@ -118,3 +118,7 @@ graph LR;
 ### Google Cloud NGFW
 - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/396
 - Video on Google NGFW from Ryan https://www.youtube.com/watch?v=OCqnf2E6zn0
+
+### Repos of Interest
+- https://github.com/terraform-google-modules/terraform-google-network/tree/master/modules/network-firewall-policy
+- https://github.com/hashicorp/terraform-provider-google/issues/17030
