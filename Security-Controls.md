@@ -3,6 +3,7 @@ see https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/wiki/Secur
 # Links
 - https://wiki.gccollab.ca/images/9/9d/Network_Security_Zoning_Reference_Architecture.pdf
 - slide 18/19 GoC profile 1-6 https://wiki.gccollab.ca/images/7/75/GC_Cloud_Connection_Patterns.pdf
+- https://services.google.com/fh/files/misc/googlecloud_european_commitments_whitepaper.pdf
 - https://cloud.google.com/architecture/fedramp-implementation-guide
 - https://cloud.google.com/blog/products/identity-security/introducing-google-cloud-firewall-plus-with-intrusion-prevention
 - https://cloud.google.com/blog/topics/developers-practitioners/zero-trust-and-beyondcorp-google-cloud
