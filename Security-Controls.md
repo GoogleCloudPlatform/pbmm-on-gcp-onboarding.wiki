@@ -12,3 +12,5 @@ see https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/wiki/Secur
 - https://cloud.google.com/distributed-cloud/edge/latest/docs/how-it-works
 - https://cloud.google.com/architecture/security-foundations/operation-best-practices#plan-breakglass
 - https://cloud.google.com/armor/docs/advanced-network-ddos#preview-mode
+- https://cloud.google.com/vertex-ai/generative-ai/docs/data-governance
+- https://cloud.google.com/architecture/configure-networks-fedramp-dod-google-cloud
