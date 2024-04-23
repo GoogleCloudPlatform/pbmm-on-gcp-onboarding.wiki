@@ -122,3 +122,6 @@ graph LR;
 ### Repos of Interest
 - https://github.com/terraform-google-modules/terraform-google-network/tree/master/modules/network-firewall-policy
 - https://github.com/hashicorp/terraform-provider-google/issues/17030
+
+## Landing Zone Documentation
+- TEF V1 - https://cloud.google.com/blog/products/devops-sre/using-the-cloud-foundation-toolkit-with-terraform
