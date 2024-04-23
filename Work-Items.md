@@ -13,6 +13,7 @@ https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/blob/main/0-bootst
 ARG TERRAFORM_VERSION=1.3.0
 ```
 - PBR routing - if via sh - no TF 1.3 upgrade
+- https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/373
 - prep VPCs for Fortigates
 - localization(no cloud build - run TF locally) - done
 - localization(terraform registry - version snapshots) - deferred - in progress via py script
