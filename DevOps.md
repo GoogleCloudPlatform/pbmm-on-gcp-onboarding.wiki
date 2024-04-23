@@ -101,6 +101,15 @@ cloud_build_private_worker_pool_id = "projects/prj-b-cicd-82vv/locations/us-cent
 cloud_build_worker_peered_ip_range = "192.168.0.0/24"
 ```
 
+## Build and Repositories
+### Cloud Build and Cloud Source Repositories
+### Azure DevOps
+#### ADO Setup
+- Get a Microsoft account
+- Get an Azure account
+- Get an ADO account
+
+
 ## FAQ
 ### Concurrent operations quota exceeded during terraform apply
 In this case in 4-projects production apply
