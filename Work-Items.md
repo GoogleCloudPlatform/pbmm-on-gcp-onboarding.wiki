@@ -1,4 +1,4 @@
-Tracking issue is [388](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/388)
+Tracking issue is [388](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/388) and [378](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/376)
 
 ## Work Items - In priority
 Review original list in 
