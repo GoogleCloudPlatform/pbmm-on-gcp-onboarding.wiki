@@ -10,3 +10,4 @@ see https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/wiki/Secur
 - https://cloud.google.com/load-balancing/docs/negs/serverless-neg-concepts
 - https://cloud.google.com/vpc/docs/private-service-connect
 - https://cloud.google.com/distributed-cloud/edge/latest/docs/how-it-works
+- https://cloud.google.com/architecture/security-foundations/operation-best-practices#plan-breakglass
