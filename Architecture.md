@@ -126,3 +126,6 @@ graph LR;
 
 ## Landing Zone Documentation
 - TEF V1 - https://cloud.google.com/blog/products/devops-sre/using-the-cloud-foundation-toolkit-with-terraform
+
+## Links
+- https://www.theregister.com/2024/01/12/first_asiapacific_to_south_america/
