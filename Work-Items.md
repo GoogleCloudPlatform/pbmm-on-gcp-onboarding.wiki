@@ -14,13 +14,15 @@ ARG TERRAFORM_VERSION=1.3.0
 ```
 - PBR routing - if via sh - no TF 1.3 upgrade
 - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/373
-- prep VPCs for Fortigates
+
 - localization(no cloud build - run TF locally) - done
 - localization(terraform registry - version snapshots) - deferred - in progress via py script
 - Hardcoding - Marian
+- - 
 - ADO Integration, (cloud shell testing as well) - Youssef / Michael
 - - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/399
-- Fortigate Overlay - shared
+- prep VPCs for Fortigates
+- Fortigate Overlay on 3-shared-network-hub-and-spoke VPC (replace transitive NVA - shared
 - - see https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/389
 - - see https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/345
 - - https://github.com/40net-cloud/fortinet-gcp-solutions/tree/master/FortiGate
