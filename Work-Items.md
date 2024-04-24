@@ -35,6 +35,7 @@ ARG TERRAFORM_VERSION=1.3.0
 - - https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/tree/main/solutions/core-landing-zone/org/org-policies
 - - https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/core-landing-zone/org/org-policies/compute-restrict-vpc-peering.yaml#L36C1-L36C37 
 - Recurrent downstream sync from the TEF - pulling in changes as required via diff
+- - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/387
 - - see fork for reference https://github.com/CloudLandingZone/terraform-example-foundation/compare/master...terraform-google-modules%3Aterraform-example-foundation%3Amaster
 
 ## To Triage
