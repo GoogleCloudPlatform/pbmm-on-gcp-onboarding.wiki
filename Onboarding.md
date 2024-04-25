@@ -2,7 +2,10 @@
 - https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/wiki/Onboarding
 
 # Options for Landing Zone Deployment
-V20240525
+V20240425
+## Deployment Options
+As of 20240425 I recommend the following.  If you want to get the LZ up as-is - use the CB/CSR default option below.  If you need the ADO (Azure DevOps) version - this is currently the default deploy goal for the main branch and is actively being worked out but not tested yet.
+
 ## Issues general to the Landing Zone
 - Consult architecture docs reverse engineering and WIP in https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/Architecture
 - full automation is pending - there are script fragments in the 6 readmes but care must be taken to mitigate any out of order execution
@@ -13,7 +16,8 @@ V20240525
 - Make sure to have over 50 - both project and billing quota
 - Issues running terraform locally on windows machines because of symlinks
 - for now (to avoid a statefile corruption between 0 and 1 stages) downgrade terraform 1.7.5 in cloud shell - per session to 1.3 via procedure https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/DevOps#terraform-downgrade-on-demand-per-cloud-shell-session
-
+- LZ delete (terraform destroy + gcloud script deletes) are in progress but not working yet
+- LZ Multi-tenancy as in 2+ LZs deployed per organization is also a WIP around org level collisions - the code is in main but needs to be fully verified. see https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/pull/385
 ## Cloud Build and CSR based Deployment
 - working but note issues above
 - use the following clean branch for cloud build
