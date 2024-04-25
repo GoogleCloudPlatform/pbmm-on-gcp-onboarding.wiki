@@ -21,6 +21,17 @@ There are two classifications in the LZ - restricted and base.
 There are three environments - development, non-production, production.
 There are two networking models - dual svpc (isolated environments) or hub-and-spoke (shared environments through NVA vms in the hub)
 
+## CI/CD Build System
+The default build system is running on Cloud Build and Cloud Source Repositories.  An alternative system will be available under Azure DevOps for both repository and build pipeline with azure or local agents.
+### CI/CD Artifacts for ADO or CB/CSR
+- The GCP Service account for ADO - IAM roles include storageAdmin
+- The GCP Service account for Terraform - per section 0-6
+- Tokens for both service accounts
+- DockerFile with build system to push image to local repository (Artifact Registry for CB/CSR)
+- pipeline yamls - see
+- - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/blob/main/build/cloudbuild-tf-apply.yaml
+- - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/blob/main/build/cloudbuild-tf-plan.yaml
+
 
 
 ## High Level Diagram - Default 3-networks-hub-and-spoke
