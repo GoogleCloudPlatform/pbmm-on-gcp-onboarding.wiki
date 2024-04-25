@@ -32,6 +32,7 @@ ARG TERRAFORM_VERSION=1.3.0
 - - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/Architecture
 - Automation/documentation - shared
 - French Documentation - either on-the-fly paired EN/FR or on demand - TBD
+- ConOps - Concept of Operations document
 - PBMM security review/evidence
 - Port over org policies from KCC LZ V2 (check sec controls mappings) - review list
 - - https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/tree/main/solutions/core-landing-zone/org/org-policies
