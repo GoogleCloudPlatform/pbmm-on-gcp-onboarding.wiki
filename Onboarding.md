@@ -7,6 +7,13 @@ V20240425
 As of 20240425 I recommend the following.  If you want to get the LZ up as-is - use the CB/CSR default option below.  If you need the ADO (Azure DevOps) version - this is currently the default deploy goal for the main branch and is actively being worked out but not tested yet.
 
 ## Issues general to the Landing Zone
+- Work items:  https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/Work-Items
+- see issue list
+- - This PBMM repo - issues carried over from the TEF - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/376
+- - TEF issues - curated list - https://github.com/terraform-google-modules/terraform-example-foundation/issues/1133#issuecomment-1980982638
+- - TEF issues in queue search on mromascanu123 in https://github.com/terraform-google-modules/terraform-example-foundation/issues
+- - TEF issues in queue search on obriensystems in https://github.com/terraform-google-modules/terraform-example-foundation/issues?q=is%3Aissue+is%3Aclosed
+- - TEF issues in queue search on fmichaelobrien in https://github.com/terraform-google-modules/terraform-example-foundation/issues?q=is%3Aissue+is%3Aclosed
 - Consult architecture docs reverse engineering and WIP in https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/Architecture
 - full automation is pending - there are script fragments in the 6 readmes but care must be taken to mitigate any out of order execution
 - periodic terraform timeouts - retry
