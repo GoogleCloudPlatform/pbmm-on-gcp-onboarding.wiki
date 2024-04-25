@@ -104,6 +104,7 @@ cloud_build_worker_peered_ip_range = "192.168.0.0/24"
 ## Build and Repositories
 ### Cloud Build and Cloud Source Repositories
 ### Azure DevOps
+see work in https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/399
 #### ADO Setup
 - Get a Microsoft account
 - Get an Azure account
