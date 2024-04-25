@@ -4,7 +4,8 @@
 - Cloud Foundation Toolkit source for terraform-google-modules - https://github.com/GoogleCloudPlatform/cloud-foundation-toolkit/blob/master/infra/terraform/test-org/org/locals.tf#L147
 
 ## TEF Install Procedure
-- follow end to end procedure from 0 to 5 in https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/360
+- General guide in https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/Onboarding#options-for-landing-zone-deployment
+- follow end to end Cloud Build / CSR based procedure from 0 to 5 in https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/360
 ### Existing Organization
 
 ### Check IAM roles on super admin
