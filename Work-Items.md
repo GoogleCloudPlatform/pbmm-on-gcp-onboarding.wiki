@@ -7,7 +7,7 @@ https://github.com/terraform-google-modules/terraform-example-foundation/issues/
 
 20240415
 - Rename repo to terraform-google-pubsec-foundation - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/397
--- Suggestion from @tackaberry:  terraform-google-canada-pubsec-foundation 
+- Suggestion from @tackaberry:  terraform-google-canada-pubsec-foundation 
 - PBR routing - if via Terraform - we need a Teraform 1.6.later upgrade on the CB (DockerFile upgrade) - not required for local TF
 https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/blob/main/0-bootstrap/Dockerfile#L18
 ```
