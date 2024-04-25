@@ -1,5 +1,5 @@
 # Onboarding
-- https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/wiki/Onboarding
+For general GCP organization/quota/cloud-identity onboarding see https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/wiki/Onboarding
 
 # Options for Landing Zone Deployment
 V20240425
