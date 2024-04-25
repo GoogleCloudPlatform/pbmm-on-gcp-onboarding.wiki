@@ -4,12 +4,15 @@
 # Options for Landing Zone Deployment
 V20240525
 ## Issues general to the Landing Zone
+- Consult architecture docs reverse engineering and WIP in https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/Architecture
 - full automation is pending - there are script fragments in the 6 readmes but care must be taken to mitigate any out of order execution
 - periodic terraform timeouts - retry
-- periodic API quota issues - retry after 30 min
+- periodic API concurrent operations quota issues - retry after 30 min - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/DevOps#concurrent-operations-quota-exceeded-during-terraform-apply
 - Some IAM permissions issues may still be existing - most are added
-- Make sure to have over 50 project and billing quota
+- the bootstrap project must have additional services enabled - see https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/DevOps#add-project-services and https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/pull/363/files
+- Make sure to have over 50 - both project and billing quota
 - Issues running terraform locally on windows machines because of symlinks
+- for now (to avoid a statefile corruption between 0 and 1 stages) downgrade terraform 1.7.5 in cloud shell - per session to 1.3 via procedure https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/DevOps#terraform-downgrade-on-demand-per-cloud-shell-session
 
 ## Cloud Build and CSR based Deployment
 - working but note issues above
@@ -19,7 +22,7 @@ V20240525
 - - and add https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/pull/363
 - will deploy until 5-app-infra but the CB triggers are missing for this section - adding
 ## ADO based Deployment
-- in progress in main
+- in progress in main via https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/399
 - ADO dockerfile and pipeline work is currently interleaved in main as a WIP
 - repo is being localized and pipelines are being added
 - cb bootstrap module is commented out
