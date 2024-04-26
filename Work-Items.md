@@ -1,5 +1,10 @@
 Tracking issue is [388](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/388) and [378](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/376)
 
+## PRs merged to the terraform-example-foundation upstream repo
+- 20240426 https://github.com/terraform-google-modules/terraform-example-foundation/pull/1175
+
+## PRs in queue for the terraform-example-foundation upstream repo
+
 ## Work Items - In priority
 Review original list in 
 https://github.com/terraform-google-modules/terraform-example-foundation/issues/1133
