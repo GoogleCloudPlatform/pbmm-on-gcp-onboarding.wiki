@@ -1,6 +1,9 @@
 # Onboarding
 For general GCP organization/quota/cloud-identity onboarding see https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/wiki/Onboarding
 - A new GCP day0 organization creation walkthrough is in https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/296
+- see the types of workspace or cloud identity step for the new org - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/blob/main/z_2024_v020_pre_tef_v4/docs/google-cloud-onboarding.md
+- the most relevant scenario is 3rd party domain and email account below
+https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/blob/main/z_2024_v020_pre_tef_v4/docs/google-cloud-onboarding.md#onboarding-category-3b1-3rd-party-email-account---3rd-party-aws-route53-domain-validation---reuse-existing-billing-account
 
 # Options for Landing Zone Deployment
 V20240425
