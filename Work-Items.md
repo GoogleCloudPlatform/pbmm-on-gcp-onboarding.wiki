@@ -1,7 +1,7 @@
 Tracking issue is [388](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/388) and [378](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/376)
 
 ## PRs merged to the terraform-example-foundation upstream repo
-- 20240426 https://github.com/terraform-google-modules/terraform-example-foundation/pull/1175
+- 20240426 bootstrap project has additional service enablements and roles now (for new orgs) https://github.com/terraform-google-modules/terraform-example-foundation/pull/1175 (same fix as https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/pull/363 )
 
 ## PRs in queue for the terraform-example-foundation upstream repo
 - region hardcoding https://github.com/terraform-google-modules/terraform-example-foundation/pull/1181 for https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/405
