@@ -1,5 +1,6 @@
 # Onboarding
 For general GCP organization/quota/cloud-identity onboarding see https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/wiki/Onboarding
+- A new GCP day0 organization creation walkthrough is in https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/296
 
 # Options for Landing Zone Deployment
 V20240425
