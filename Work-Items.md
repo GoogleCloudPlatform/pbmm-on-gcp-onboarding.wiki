@@ -37,6 +37,7 @@ ARG TERRAFORM_VERSION=1.3.0
 - Architecture reverse engineering - shared
 - - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/Architecture
 - Automation/documentation - shared
+- - Delete all or part of the LZ - repeated developer workflow - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/390
 - French Documentation - either on-the-fly paired EN/FR or on demand - TBD
 - ConOps - Concept of Operations document
 - PBMM security review/evidence
