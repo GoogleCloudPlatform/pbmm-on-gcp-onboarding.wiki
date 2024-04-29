@@ -25,8 +25,10 @@ ARG TERRAFORM_VERSION=1.3.0
 - localization(terraform registry - version snapshots) - deferred - in progress via py script
 - Hardcoding - Marian
 - - 
-- ADO Integration, (cloud shell testing as well) - Youssef / Michael
+- ADO Integration, (cloud shell testing as well) - Michael / Youssef
 - - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/399
+- - https://hub.docker.com/r/obrienlabs/terraform-example-foundation-ado/tags
+- - for https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/409
 - prep VPCs for Fortigates
 - Fortigate Overlay on 3-shared-network-hub-and-spoke VPC (replace transitive NVA - shared
 - - see https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/389
@@ -34,6 +36,9 @@ ARG TERRAFORM_VERSION=1.3.0
 - - https://github.com/40net-cloud/fortinet-gcp-solutions/tree/master/FortiGate
 - - https://github.com/fortinet/fortigate-tutorial-gcp/tree/main/terraform
 
+- Google NGFW / Firewall+ (cloud native option to the Fortigate NGFW)
+- - can be a direct copy/overlay on 3-networks-hub-and-spoke or a pluggable architecture where we can use any of the 3 - transitive VMs, Fortigates or GCP NFGW
+- - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/396
 - Architecture reverse engineering - shared
 - - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/Architecture
 - Automation/documentation - shared
