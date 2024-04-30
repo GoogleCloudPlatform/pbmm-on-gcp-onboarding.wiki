@@ -282,10 +282,45 @@ Some things to try next:
 * Run `gcloud topic --help` to learn about advanced features of the SDK like arg files and output formatting
 * Run `gcloud cheat-sheet` to see a roster of go-to `gcloud` commands.
 
+michaelobrien@mbp7 pbmm-on-gcp-onboarding % gcloud config set project tef-olapp
+WARNING: Your active project does not match the quota project in your local Application Default Credentials file. This might result in unexpected quota issues.
+
+To update your Application Default Credentials quota project, use the `gcloud auth application-default set-quota-project` command.
+Updated property [core/project].
+
 ```
 
+#### Fix ADC for local user credentials
+- https://cloud.google.com/docs/authentication/provide-credentials-adc#local-user-cred
+```
+michaelobrien@mbp7 pbmm-on-gcp-onboarding % gcloud auth application-default set-quota-project tef-olapp
+ERROR: (gcloud.auth.application-default.set-quota-project) The application default credentials are not user credentials, quota project cannot be added.
+```
 
 <img width="1489" alt="Screenshot 2024-04-30 at 11 06 51" src="https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/assets/24765473/e6635078-8c71-4b46-a6c8-005042541feb">
+
+```
+michaelobrien@mbp7 pbmm-on-gcp-onboarding % gcloud auth application-default login
+Your browser has been opened to visit:
+
+    https://accounts.google.com/o/oauth2/auth?response_type=code&client_id=764086051850-6qr4p6gpi6hn506pt8ejuq83d...hod=S256
+
+Credentials saved to file: [/Users/michaelobrien/.config/gcloud/application_default_credentials.json]
+
+These credentials will be used by any library that requests Application Default Credentials (ADC).
+
+Quota project "tef-olapp" was added to ADC which can be used by Google client libraries for billing and quota. Note that some services may still bill the project owning the resource.
+
+```
+
+<img width="1494" alt="Screenshot 2024-04-30 at 11 12 47" src="https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/assets/24765473/3e599693-5c52-4b21-b206-2740ec4c1298">
+
+```
+we are good now
+ichaelobrien@mbp7 pbmm-on-gcp-onboarding % gcloud config set project tef-olapp                        
+Updated property [core/project].
+```
+
 
 ### Concurrent operations quota exceeded during terraform apply
 In this case in 4-projects production apply
