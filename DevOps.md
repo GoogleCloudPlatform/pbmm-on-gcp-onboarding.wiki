@@ -172,6 +172,121 @@ To https://dev.azure.com/obrienlabsxyz/pbmm-on-gcp-onboarding/_git/pbmm-on-gcp-o
 
 
 ## FAQ
+
+### Authenticate a Local cloud shell
+#### Initial state = service account impersonation for different org
+On mac
+```
+michaelobrien@mbp7 pbmm-on-gcp-onboarding % gcloud config list
+[auth]
+impersonate_service_account = bigquery-ol-sa@bigquery-ol.iam.gserviceaccount.com
+[compute]
+region = us-central1
+zone = us-central1-a
+[core]
+account = michael@obrienlabs.xyz
+disable_usage_reporting = False
+project = bigquery-ol
+
+Your active configuration is: [obrienlabs-dev]
+
+Updates are available for some Google Cloud CLI components.  To install them,
+please run:
+  $ gcloud components update
+```
+#### Final state = direct super admin access for target org
+- https://cloud.google.com/docs/authentication/gcloud#local
+```
+michaelobrien@mbp7 pbmm-on-gcp-onboarding % gcloud init
+Welcome! This command will take you through the configuration of gcloud.
+
+Settings from your current configuration [obrienlabs-dev] are:
+auth:
+  impersonate_service_account: bigquery-ol-sa@bigquery-ol.iam.gserviceaccount.com
+compute:
+  region: us-central1
+  zone: us-central1-a
+core:
+  account: michael@obrienlabs.xyz
+  disable_usage_reporting: 'False'
+  project: bigquery-ol
+
+Pick configuration to use:
+ [1] Re-initialize this configuration [obrienlabs-dev] with new settings 
+ [2] Create a new configuration
+ [3] Switch to and re-initialize existing configuration: [cloud-code]
+ [4] Switch to and re-initialize existing configuration: [default]
+ [5] Switch to and re-initialize existing configuration: [michael-clouddevops-dev]
+Please enter your numeric choice:  2
+
+Enter configuration name. Names start with a lower case letter and contain only lower case letters a-z, digits 0-9, and hyphens '-':  olapp
+Your current configuration has been set to: [olapp]
+
+You can skip diagnostics next time by using the following flag:
+  gcloud init --skip-diagnostics
+
+Network diagnostic detects and fixes local network connection issues.
+Checking network connection...done.                                                                                                                                              
+Reachability Check passed.
+Network diagnostic passed (1/1 checks passed).
+
+Choose the account you would like to use to perform operations for this configuration:
+ [1] michael@clouddevops.dev
+ [2] michael@containerized.org
+ [3] michael@obrienlabs.dev
+ [4] michael@obrienlabs.xyz
+ [5] root@kcc.landing.systems
+ [6] Log in with a new account
+Please enter your numeric choice:  6
+
+Your browser has been opened to visit:
+
+    https://accounts.google.com/o/oauth2/auth?response_type=code&client_id=32555940559.apps.googleusercontent.com&redirect_uri=http%3A%2F%2Flocalhost%3A8085%2F&scope=openid+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+htt..._method=S256
+
+You are logged in as: [michael@obrienlabs.app].
+
+Pick cloud project to use: 
+ [1] fortigate-terraform-olapp
+ [2] gcloud-ola
+ [3] kcc-olapp
+ [4] prj-b-cicd-wm4z
+ [5] prj-b-seed-31ca
+ [6] tef-olapp
+ [7] Enter a project ID
+ [8] Create a new project
+Please enter numeric choice or text value (must exactly match list item):  tef-olapp
+
+Your current project has been set to: [tef-olapp].
+
+Not setting default zone/region (this feature makes it easier to use
+[gcloud compute] by setting an appropriate default value for the
+--zone and --region flag).
+See https://cloud.google.com/compute/docs/gcloud-compute section on how to set
+default compute region and zone manually. If you would like [gcloud init] to be
+able to do this for you the next time you run it, make sure the
+Compute Engine API is enabled for your project on the
+https://console.developers.google.com/apis page.
+
+Your Google Cloud SDK is configured and ready to use!
+
+* Commands that require authentication will use michael@obrienlabs.app by default
+* Commands will reference project `tef-olapp` by default
+Run `gcloud help config` to learn how to change individual settings
+
+This gcloud configuration is called [olapp]. You can create additional configurations if you work with multiple accounts and/or projects.
+Run `gcloud topic configurations` to learn more.
+
+Some things to try next:
+
+* Run `gcloud --help` to see the Cloud Platform services you can interact with. And run `gcloud help COMMAND` to get help on any gcloud command.
+* Run `gcloud topic --help` to learn about advanced features of the SDK like arg files and output formatting
+* Run `gcloud cheat-sheet` to see a roster of go-to `gcloud` commands.
+
+```
+
+
+<img width="1489" alt="Screenshot 2024-04-30 at 11 06 51" src="https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/assets/24765473/e6635078-8c71-4b46-a6c8-005042541feb">
+
 ### Concurrent operations quota exceeded during terraform apply
 In this case in 4-projects production apply
 
