@@ -1,4 +1,7 @@
-see https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/wiki/Security_Controls
+# LZ V3 security controls coverage is a WIP for this TEF V4 LZ
+
+- see LZ V2 https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/wiki/Security_Controls
+- see LZ V1 (deprecated TEF V1 version) - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/blob/main/z_2024_v020_pre_tef_v4/docs/google-cloud-security-controls.md
 
 # Links
 - https://wiki.gccollab.ca/images/9/9d/Network_Security_Zoning_Reference_Architecture.pdf
