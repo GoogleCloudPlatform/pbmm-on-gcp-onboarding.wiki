@@ -44,3 +44,40 @@ As of 20240425 I recommend the following.  If you want to get the LZ up as-is - 
 ## Feature Requests in queue
 - a replacement for the transitivity VMs via Fortinet Fortigates and optionally GCP Firewall+/NGFW
 -
+
+
+# Example Landing Zone Deploy with Decisions
+## Decide Workspace or Cloud Identity Super Admin account
+## Decide cloud shell, local SDK or VM/AVD
+## If not cloud shell - install SDK, GCP authenticate and set billing credentials on local shell/VM
+## Clean GCP Organization with domain registration/validation
+## 52+ Quota required for billing and projects quota
+## Create LZ folder
+## Create bootstrap project off folder
+## Add service enablement to bootstrap project
+## Add IAM roles to super admin account
+## Clone base repo
+## Doing 0-bootstrap
+### Copy 0-bootstrap tfvars
+### Verify GCP groups set or not set
+- enterprise setup may have added them already
+### Fill out tfvars
+- orgid, billingid, create groups (2) flags, group emails
+- region (this one is problematic as of 202404)
+### Modify any hardcoded regions in the yamls
+### Downgrade to Terraform 1.3.10 for now
+### optionally skip validation - issue with main
+### terraform init
+### terraform plan
+### terraform apply
+### Triage any authentication timeout errors with exponential backoff and relogin
+### Triage any IAM errors with IAM role additions - raise PR
+### Triage any service errors with service enablements on bootstrap project - raise PR
+### Triage any errors on tfvars configuration errors - rerun apply
+### Triage any idempotent errors on existing service collisions on 2nd run - rename/orphan/delete - rerun apply
+### Triage any authentication timeout errors with exponential backoff and relogin
+### apply is complete - note terraform outputs
+
+
+### Triage any groups creation errors
+###
