@@ -7,9 +7,9 @@ The current main branch has a partial switch to local deployment in prep of ado.
 To bring up CB/CSR for now - use the older clean branch
 https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/tree/gh357-tef-v4-fork
 
-With the addition of the 3rd PR before the disablement of CB.tf went in
-
-https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/pull/369
+With the addition of the 2nd/3rd PR before the disablement of CB.tf went in
+- https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/pull/363
+- https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/pull/369
 
 This branch is essentially still a clean TEF copy with some readme, service, IAM changes before pulling out cloud build and csr.
 
