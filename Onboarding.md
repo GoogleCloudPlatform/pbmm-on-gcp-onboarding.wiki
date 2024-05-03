@@ -32,9 +32,10 @@ As of 20240425 I recommend the following.  If you want to get the LZ up as-is - 
 ## Cloud Build and CSR based Deployment
 - working but note issues above
 - use the following clean branch for cloud build
-- - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/tree/243-tef-retrofit
+- - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/tree/gh357-tef-v4-fork
 - - with changes in https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/pull/366
 - - and add https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/pull/363
+- - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/pull/369
 - will deploy until 5-app-infra but the CB triggers are missing for this section - adding
 ## ADO based Deployment
 - in progress in main via https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/399
