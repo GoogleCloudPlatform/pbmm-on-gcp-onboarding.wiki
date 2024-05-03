@@ -10,6 +10,18 @@ V20240425
 ## Deployment Options
 As of 20240425 I recommend the following.  If you want to get the LZ up as-is - use the CB/CSR default option below.  If you need the ADO (Azure DevOps) version - this is currently the default deploy goal for the main branch and is actively being worked out but not tested yet.
 
+## 20240502: Repo state
+The current main branch has a partial switch to local deployment in prep of ado.  There was a pr merged without readme adjustments and without the full retrofit towards ado support and local terraform support - as an addition not the current removal - see 399
+
+To bring up CB/CSR for now - use the older clean branch
+https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/tree/gh357-tef-v4-fork
+
+With the addition of the 2nd/3rd PR before the disablement of CB.tf went in
+- https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/pull/363
+- https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/pull/369
+
+This branch is essentially still a clean TEF copy with some readme, service, IAM changes before pulling out cloud build and csr.
+
 ## Issues general to the Landing Zone
 - Work items:  https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/Work-Items
 - see issue list
