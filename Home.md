@@ -2,7 +2,7 @@
 This documentation is adhoc/staging/draft documentation for velocity.  Once documents are stabilized they are moved over to the repo as MD files
 
 ## 20240502: Repo state
-The current main branch has a partial switch to local deployment in prep of ado.  There was a pr merged without readme adjustments and without the full retrofit towards ado support - as an addition not the current removal - see 399
+The current main branch has a partial switch to local deployment in prep of ado.  There was a pr merged without readme adjustments and without the full retrofit towards ado support and local terraform support - as an addition not the current removal - see 399
 
 To bring up CB/CSR for now - use the older clean branch
 https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/tree/gh357-tef-v4-fork
