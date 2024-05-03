@@ -330,3 +330,7 @@ retry fixes the API quota CONCURRENT_OPERATIONS_QUOTA_EXCEEDED issue - wait 60 m
 <img width="1443" alt="Screenshot 2024-04-16 at 16 23 01" src="https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/assets/24765473/9f9ab292-cec4-4ccc-9c8e-ad01073489b3">
 
 <img width="1072" alt="Screenshot 2024-04-16 at 16 20 57" src="https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/assets/24765473/ed89124f-bc2d-4f1e-bc90-6b837e30c148">
+
+## Simulation
+### Simulate GKE zone Failures
+- https://cloud.google.com/kubernetes-engine/docs/tutorials/simulate-zone-failure
