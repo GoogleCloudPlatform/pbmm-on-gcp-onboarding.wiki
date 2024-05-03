@@ -13,7 +13,7 @@ With the addition of the 2nd/3rd PR before the disablement of CB.tf went in
 
 This branch is essentially still a clean TEF copy with some readme, service, IAM changes before pulling out cloud build and csr.
 
-Details on https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/tree/gh357-tef-v4-fork
+Details on https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/Onboarding
 
 - [Architecture](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/Architecture)
 - [Asset Inventory](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/Asset-Inventory)
