@@ -1,5 +1,20 @@
 # Documentation
 This documentation is adhoc/staging/draft documentation for velocity.  Once documents are stabilized they are moved over to the repo as MD files
+
+## 20240502: Repo state
+The current main branch has a partial switch to local deployment in prep of ado.  There was a pr merged without readme adjustments and without the full retrofit towards ado support - as an addition not the current removal - see 399
+
+To bring up CB/CSR for now - use the older clean branch
+https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/tree/gh357-tef-v4-fork
+
+With the addition of the 3rd PR before the disablement of CB.tf went in
+
+https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/pull/369
+
+This branch is essentially still a clean TEF copy with some readme, service, IAM changes before pulling out cloud build and csr.
+
+Details on https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/tree/gh357-tef-v4-fork
+
 - [Architecture](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/Architecture)
 - [Asset Inventory](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/Asset-Inventory)
 - [Design Issues](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/Design-Issues)
