@@ -10,6 +10,9 @@ V20240425
 ## Deployment Options
 As of 20240425 I recommend the following.  If you want to get the LZ up as-is - use the CB/CSR default option below.  If you need the ADO (Azure DevOps) version - this is currently the default deploy goal for the main branch and is actively being worked out but not tested yet.
 
+## 20240504: Repo state: CB/CSR are the default for the main branch
+The main branch is ready for Cloud Build / Cloud Source Repositories out of the box.  For ADO support this is in queue via https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/399 after a TEF upstream merge via https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/387
+
 ## 20240502: Repo state
 The current main branch has a partial switch to local deployment in prep of ado.  There was a pr merged without readme adjustments and without the full retrofit towards ado support and local terraform support - as an addition not the current removal - see 399
 
