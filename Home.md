@@ -1,6 +1,9 @@
 # Documentation
 This documentation is adhoc/staging/draft documentation for velocity.  Once documents are stabilized they are moved over to the repo as MD files
 
+## 20240504: Repo state: CB/CSR are the default for the main branch
+The main branch is ready for Cloud Build / Cloud Source Repositories out of the box.  For ADO support this is in queue via https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/399 after a TEF upstream merge via https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/387
+
 ## 20240502: Repo state
 The current main branch has a partial switch to local deployment in prep of ado.  There was a pr merged without readme adjustments and without the full retrofit towards ado support and local terraform support - as an addition not the current removal - see 399
 
