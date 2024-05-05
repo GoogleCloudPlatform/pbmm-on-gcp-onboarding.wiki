@@ -116,7 +116,7 @@ see work in https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues
 ## Upstream Repository Sync
 - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/387
 
-## pbmm (upstream) - to ado repo
+## github (upstream) - to ado repo
 
 ```
 michaelobrien@mbp7 pbmm-on-gcp-onboarding % git remote add upstream https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding.git 
@@ -135,36 +135,51 @@ Already up to date.
 expected - as we just cloned the repo into ADO - however pull in some new changes on the upstream branch
 ```
 
-michaelobrien@mbp7 pbmm-on-gcp-onboarding % git checkout gh399-ado
-Switched to branch 'gh399-ado'
-Your branch is up to date with 'origin/gh399-ado'.
-michaelobrien@mbp7 pbmm-on-gcp-onboarding % git merge upstream/gh399-ado gh399-ado
-Updating b389d90..52b57c8
-Fast-forward
- 0-bootstrap/README-Azure-DevOps.md | 73 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++------
- 0-bootstrap/ado.tf.example         | 15 +++++++++++++++
- 2 files changed, 82 insertions(+), 6 deletions(-)
- create mode 100644 0-bootstrap/ado.tf.example
+michaelobrien@mbp7 pbmm-on-gcp-onboarding % git checkout --track origin/gh399-ado
+branch 'gh399-ado' set up to track 'origin/gh399-ado'.
+Switched to a new branch 'gh399-ado'
 
+
+michaelobrien@mbp7 pbmm-on-gcp-onboarding % git remote -v                                                                            
+origin	https://obrienlabsxyz@dev.azure.com/obrienlabsxyz/pbmm-on-gcp-onboarding/_git/pbmm-on-gcp-onboarding (fetch)
+origin	https://obrienlabsxyz@dev.azure.com/obrienlabsxyz/pbmm-on-gcp-onboarding/_git/pbmm-on-gcp-onboarding (push)
+upstream	https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding.git (fetch)
+upstream	https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding.git (push)
+michaelobrien@mbp7 pbmm-on-gcp-onboarding % vi 0-bootstrap/terraform.example.tfvars                                                  
+michaelobrien@mbp7 pbmm-on-gcp-onboarding % git merge upstream/gh399-ado gh399-ado                                                                        
+Merge made by the 'ort' strategy.
+ 0-bootstrap/README-Azure-DevOps.md   | 115 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++-----
+ 0-bootstrap/README.md                |  19 +++++++++++++++++++
+ 0-bootstrap/terraform.example.tfvars |  18 +++++++++++++++++-
+ 0-bootstrap/variables.tf             |   7 +++++++
+ 0-bootstrap/versions.tf              |   7 +++++++
+ 5 files changed, 160 insertions(+), 6 deletions(-)
 michaelobrien@mbp7 pbmm-on-gcp-onboarding % git status
 On branch gh399-ado
-Your branch is ahead of 'origin/gh399-ado' by 2 commits.
+Your branch is ahead of 'origin/gh399-ado' by 14 commits.
   (use "git push" to publish your local commits)
 
 nothing to commit, working tree clean
-michaelobrien@mbp7 pbmm-on-gcp-onboarding % git push origin gh399-ado
-Enumerating objects: 11, done.
-Counting objects: 100% (11/11), done.
+michaelobrien@mbp7 pbmm-on-gcp-onboarding % git commit -m "#399 - github to ado upstream merge"
+On branch gh399-ado
+Your branch is ahead of 'origin/gh399-ado' by 14 commits.
+  (use "git push" to publish your local commits)
+
+nothing to commit, working tree clean
+michaelobrien@mbp7 pbmm-on-gcp-onboarding % git push origin gh399-ado                                                                                     
+Enumerating objects: 74, done.
+Counting objects: 100% (68/68), done.
 Delta compression using up to 10 threads
-Compressing objects: 100% (8/8), done.
-Writing objects: 100% (8/8), 3.41 KiB | 3.41 MiB/s, done.
-Total 8 (delta 5), reused 0 (delta 0), pack-reused 0
-remote: Analyzing objects... (8/8) (6 ms)
-remote: Validating commits... (2/2) done (0 ms)
-remote: Storing packfile... done (81 ms)
-remote: Storing index... done (47 ms)
+Compressing objects: 100% (54/54), done.
+Writing objects: 100% (54/54), 14.85 KiB | 14.85 MiB/s, done.
+Total 54 (delta 40), reused 0 (delta 0), pack-reused 0
+remote: Analyzing objects... (54/54) (10 ms)
+remote: Validating commits... (14/14) done (1 ms)
+remote: Storing packfile... done (89 ms)
+remote: Storing index... done (63 ms)
 To https://dev.azure.com/obrienlabsxyz/pbmm-on-gcp-onboarding/_git/pbmm-on-gcp-onboarding
-   b389d90..52b57c8  gh399-ado -> gh399-ado
+   bb6d4e0..bc6bc4c  gh399-ado -> gh399-ado
+
 
 ```
 <img width="1463" alt="Screenshot 2024-04-29 at 12 04 05" src="https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/assets/24765473/446984cd-3b24-478c-878f-90bc3c9505e7">
