@@ -1,6 +1,16 @@
 # Documentation
 This documentation is adhoc/staging/draft documentation for velocity.  Once documents are stabilized they are moved over to the repo as MD files
 
+- [Architecture](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/Architecture)
+- [Asset Inventory](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/Asset-Inventory)
+- [Design Issues](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/Design-Issues)
+- [DevOps](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/DevOps)
+- [Onboarding](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/Onboarding)
+- [Release And Issues Tracking](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/Release-and-Issues-Tracking)
+- [Security Controls](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/Security-Controls)
+- [Work Items](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/Work-Items)
+
+
 ## 20240504: Repo state: CB/CSR are the default for the main branch
 The main branch is ready for Cloud Build / Cloud Source Repositories out of the box.  For ADO support this is in queue via https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/399 after a TEF upstream merge via https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/387
 
@@ -18,11 +28,10 @@ This branch is essentially still a clean TEF copy with some readme, service, IAM
 
 Details on https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/Onboarding
 
-- [Architecture](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/Architecture)
-- [Asset Inventory](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/Asset-Inventory)
-- [Design Issues](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/Design-Issues)
-- [DevOps](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/DevOps)
-- [Onboarding](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/Onboarding)
-- [Release And Issues Tracking](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/Release-and-Issues-Tracking)
-- [Security Controls](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/Security-Controls)
-- [Work Items](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/Work-Items)
+
+# Repository Layout
+- upstream repo https://github.com/terraform-google-modules/terraform-example-foundation
+- our copy https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding
+- using modules from https://github.com/GoogleCloudPlatform/cloud-foundation-toolkit
+- published to for example via magic modules to repos like https://github.com/terraform-google-modules/terraform-google-project-factory
+- in the future we may switch to https://github.com/GoogleCloudPlatform/cloud-foundation-fabric/tree/master/fast
