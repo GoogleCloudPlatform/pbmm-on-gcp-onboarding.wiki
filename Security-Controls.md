@@ -1,6 +1,9 @@
 # LZ V3 security controls coverage is a WIP for this TEF V4 LZ
+- see Security Foundations Blueprint - https://cloud.google.com/architecture/security-foundations and https://cloud.google.com/architecture/security-foundations/printable
+- compliant with NIST-800-53 - https://cloud.google.com/security/compliance/nist800-53 - see https://cloud.google.com/security/solutions/security-foundation
+- see upstream repository https://github.com/terraform-google-modules/terraform-example-foundation
 
-- see LZ V2 https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/wiki/Security_Controls
+- see LZ V2 (managed clients only) https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/wiki/Security_Controls
 - see LZ V1 (deprecated TEF V1 version) - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/blob/main/z_2024_v020_pre_tef_v4/docs/google-cloud-security-controls.md
 
 # Links
