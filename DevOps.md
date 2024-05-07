@@ -20,28 +20,78 @@ gcloud components update
 ``` 
 ![image](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/assets/24765473/26f1f66f-9639-4781-9a14-21731151d9ac)
 
+#### Load puttygen, certificate, clone repo
+- https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
 
+```
+git clone git@github.com:GoogleCloudPlatform/pbmm-on-gcp-onboarding.git
+```
 ### Local OSX
 
-### Check IAM roles on super admin
+### Create folder off org
+![image](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/assets/24765473/dacf13e1-c5e3-4b1d-bb37-0872a0fc68d8)
+
+after about 2 min note the folder id ie: "878436685331"
+### Create bootstrap project off folder
+![image](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/assets/24765473/b5b5f77f-5834-49b6-b121-d7946f18b31c)
+
+
+
+
 
 ### Add project services
 ```
-michael@cloudshell:~/tef-oldev$ gcloud config set project tef-oldev
-Updated property [core/project].
-michael@cloudshell:~/tef-oldev (tef-oldev)$ mkdir github
-michael@cloudshell:~/tef-oldev (tef-oldev)$ cd github/
-michael@cloudshell:~/tef-oldev/github (tef-oldev)$ git clone https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding.git
-michael@cloudshell:~/tef-oldev/github (tef-oldev)$ gcloud services enable cloudresourcemanager.googleapis.com
-michael@cloudshell:~/tef-oldev/github (tef-oldev)$ gcloud services enable cloudbilling.googleapis.com
-michael@cloudshell:~/tef-oldev/github (tef-oldev)$ gcloud services enable iam.googleapis.com
-    gcloud services enable cloudkms.googleapis.com
-michael@cloudshell:~/tef-oldev/github (tef-oldev)$ gcloud services enable servicenetworking.googleapis.com
-michael@cloudshell:~/tef-oldev/github (tef-oldev)$ gcloud services enable cloudidentity.googleapis.com
+
+gcloud config set project tef-oldev2
+
+exiting services
+gcloud services list
+NAME                                TITLE
+analyticshub.googleapis.com         Analytics Hub API
+bigquery.googleapis.com             BigQuery API
+bigqueryconnection.googleapis.com   BigQuery Connection API
+bigquerydatapolicy.googleapis.com   BigQuery Data Policy API
+bigquerymigration.googleapis.com    BigQuery Migration API
+bigqueryreservation.googleapis.com  BigQuery Reservation API
+bigquerystorage.googleapis.com      BigQuery Storage API
+cloudapis.googleapis.com            Google Cloud APIs
+cloudtrace.googleapis.com           Cloud Trace API
+dataform.googleapis.com             Dataform API
+dataplex.googleapis.com             Cloud Dataplex API
+datastore.googleapis.com            Cloud Datastore API
+logging.googleapis.com              Cloud Logging API
+monitoring.googleapis.com           Cloud Monitoring API
+servicemanagement.googleapis.com    Service Management API
+serviceusage.googleapis.com         Service Usage API
+sql-component.googleapis.com        Cloud SQL
+storage-api.googleapis.com          Google Cloud Storage JSON API
+storage-component.googleapis.com    Cloud Storage
+storage.googleapis.com              Cloud Storage API
+
+Add the following
+gcloud services enable cloudresourcemanager.googleapis.com
+gcloud services enable cloudbilling.googleapis.com
+gcloud services enable iam.googleapis.com
+gcloud services enable cloudkms.googleapis.com
+gcloud services enable servicenetworking.googleapis.com
+gcloud services enable cloudidentity.googleapis.com
+gcloud services enable cloudbuild.googleapis.com
 
 ```
 
-### Terraform downgrade
+### Check IAM roles on super admin
+
+### Terraform downgrade to 1.3.10
+- https://releases.hashicorp.com/terraform/1.3.10
+```
+terraform --version
+Terraform v1.3.10
+on windows_amd64
+
+Your version of Terraform is out of date! The latest version
+is 1.8.2. You can update by downloading from https://www.terraform.io/downloads.html
+```
+### Terraform downgrade to 1.6.6
 From 1.7.5 to 1.6.6
 https://releases.hashicorp.com/terraform/1.6.6/
 ```
