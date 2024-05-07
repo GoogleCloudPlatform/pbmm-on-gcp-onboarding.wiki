@@ -11,6 +11,7 @@
 ### Cloud Shell
 ### Local Windows
 - see https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/DevOps#authenticate-a-local-cloud-shell
+- TODO - verify sh on windows working with ming64 https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/429
 #### Install Gcloud SDK
 - https://cloud.google.com/sdk/docs/install
 
