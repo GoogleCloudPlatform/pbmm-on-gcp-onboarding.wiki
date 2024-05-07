@@ -8,6 +8,21 @@
 - follow end to end Cloud Build / CSR based procedure from 0 to 5 in https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/360
 ### Existing Organization
 
+### Cloud Shell
+### Local Windows
+- see https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/DevOps#authenticate-a-local-cloud-shell
+#### Install Gcloud SDK
+- https://cloud.google.com/sdk/docs/install
+
+```
+C:\wse_github\GoogleCloudPlatform\p6gen1>gcloud init
+gcloud components update
+``` 
+![image](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/assets/24765473/26f1f66f-9639-4781-9a14-21731151d9ac)
+
+
+### Local OSX
+
 ### Check IAM roles on super admin
 
 ### Add project services
