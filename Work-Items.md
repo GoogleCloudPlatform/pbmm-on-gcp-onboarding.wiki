@@ -11,7 +11,29 @@ Review original list in
 https://github.com/terraform-google-modules/terraform-example-foundation/issues/1133
 https://github.com/terraform-google-modules/terraform-example-foundation/issues/1183
 
-20240415
+### 20240508
+#### Done
+- harcoding removal
+- parameterization via single config file
+- local terraform running
+- multi-tenant LZ (multi folder)
+- PBR script only
+
+#### In progress
+- Automation
+- 3-n-h-a-s architecture adjustment
+- keeping CB/CSR option along with new local TF and ADO options - currently switched via commenting but needs automation
+- ADO
+- 
+#### Not started yet - what fits in Phase 1 delivery
+- PBR Terraform
+- shared VPC subnet sharing at the individual level with services projects
+- NGFW connectivity via terraform
+
+#### Not started yet - what is moved to Phase 1 delivery
+
+
+### 20240415
 - Rename repo to terraform-google-pubsec-foundation - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/397 
 - PBR routing - if via Terraform - we need a Teraform 1.6.later upgrade on the CB (DockerFile upgrade) - not required for local TF
 https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/blob/main/0-bootstrap/Dockerfile#L18
