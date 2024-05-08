@@ -12,8 +12,10 @@ https://github.com/terraform-google-modules/terraform-example-foundation/issues/
 https://github.com/terraform-google-modules/terraform-example-foundation/issues/1183
 
 ### 20240508
+- DI wiki https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/Design-Issues
+- Issue tracking https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/376 and https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/388 
 #### Done
-- harcoding removal
+- hardcoding removal
 - parameterization via single config file
 - local terraform running
 - multi-tenant LZ (multi folder)
