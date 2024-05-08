@@ -19,7 +19,8 @@ Options set are
 - specific 3-networks-hub-and-spoke
 - default 4-projects
 ### High Level Diagram - Development environment only
-<img width="1136" alt="Screenshot 2024-04-17 at 12 15 17" src="https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/assets/24765473/8e86d955-ac15-49e8-b619-8c424a21c0bf">
+
+<img width="1074" alt="Screenshot 2024-05-08 at 14 15 02" src="https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/assets/24765473/8ea5e033-5cc2-444c-a3a8-83da5652444d">
 
 
 ### High Level Diagram - All dev/nonprod/prod environments
