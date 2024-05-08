@@ -24,7 +24,7 @@ https://github.com/terraform-google-modules/terraform-example-foundation/issues/
 - 3-n-h-a-s architecture adjustment
 - keeping CB/CSR option along with new local TF and ADO options - currently switched via commenting but needs automation
 - ADO - manual repos for now with optional pipeline trigger, terraform image is hardcoded for now - 
-- ADO - pipelines past 0-bootstrap - fully automated like or similar to CB https://console.cloud.google.com/cloud-build/builds;region=us-central1?referrer=search&project=prj-b-cicd-82vv&supportedpurview=project
+- ADO - pipelines past 0-bootstrap - fully automated including dry-run - like or similar to CB https://console.cloud.google.com/cloud-build/builds;region=us-central1?referrer=search&project=prj-b-cicd-82vv&supportedpurview=project
 - 
 #### Not started yet - what fits in Phase 1 delivery
 - 
