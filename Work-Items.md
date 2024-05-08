@@ -19,7 +19,7 @@ https://github.com/terraform-google-modules/terraform-example-foundation/issues/
 - parameterization via single config file
 - local terraform running
 - multi-tenant LZ (multi folder)
-- PBR script only
+- PBR script only example
 
 #### In progress
 - Automation
@@ -29,8 +29,8 @@ https://github.com/terraform-google-modules/terraform-example-foundation/issues/
 - ADO - pipelines past 0-bootstrap - fully automated including dry-run - like or similar to CB https://console.cloud.google.com/cloud-build/builds;region=us-central1?referrer=search&project=prj-b-cicd-82vv&supportedpurview=project
 - 
 #### Not started yet - what fits in Phase 1 delivery
-- 
-- PBR Terraform
+- Fortigate integration - removal of existing transitive NVA's
+- PBR Terraform integration of script example
 - shared VPC subnet sharing at the individual level with services projects
 - NGFW connectivity via terraform
 
