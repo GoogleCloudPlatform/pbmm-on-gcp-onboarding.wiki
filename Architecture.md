@@ -20,8 +20,7 @@ Options set are
 - default 4-projects
 ### High Level Diagram - Development environment only
 
-<img width="1074" alt="Screenshot 2024-05-08 at 14 15 02" src="https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/assets/24765473/8ea5e033-5cc2-444c-a3a8-83da5652444d">
-
+<img width="1094" alt="Screenshot 2024-05-08 at 14 23 35" src="https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/assets/24765473/36904340-f73e-4cee-8b22-b77503bfcf00">
 #### Shared VPC
 
 <img width="1094" alt="Screenshot 2024-05-08 at 14 23 35" src="https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/assets/24765473/36904340-f73e-4cee-8b22-b77503bfcf00">
