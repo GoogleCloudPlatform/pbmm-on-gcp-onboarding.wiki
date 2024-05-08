@@ -22,6 +22,11 @@ Options set are
 
 <img width="1094" alt="Screenshot 2024-05-08 at 14 23 35" src="https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/assets/24765473/36904340-f73e-4cee-8b22-b77503bfcf00">
 
+Hub and Spoke networks are peered, but the spoke has the following examples.
+- 1 - floating BU (no peering or sharedVPC subnets)
+- 2 - bu-base - regular subnet sharedVPC sharing of the 2 regional single subnets
+- 3 - bu-peering - an example of peering with the spoke.
+
 #### Shared VPCs
 
 <img width="1267" alt="Screenshot 2024-05-08 at 14 29 19" src="https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/assets/24765473/c7a4c942-fdf0-4937-82ee-d747f5df7015">
