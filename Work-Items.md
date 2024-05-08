@@ -32,7 +32,8 @@ https://github.com/terraform-google-modules/terraform-example-foundation/issues/
 - shared VPC subnet sharing at the individual level with services projects
 - NGFW connectivity via terraform
 
-#### Not started yet - what is moved to Phase 1 delivery
+#### Not started yet - what is moved to Phase 2 delivery
+- 
 
 
 ### 20240415
