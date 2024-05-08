@@ -7,7 +7,7 @@ The Public Sector Secure PBMM Landing Zone is a collection of modules that is a 
 
 ## High Level Diagram - Default 3-networks-hub-and-spoke
 
-This diagram is [3-netoworks-hub-and-spoke](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/tree/main/3-networks-hub-and-spoke) centered - not [3-dual-svpc](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/tree/main/3-networks-dual-svpc)
+This diagram is [3-networks-hub-and-spoke](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/tree/main/3-networks-hub-and-spoke) centered - not [3-dual-svpc](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/tree/main/3-networks-dual-svpc)
 At this point we will manage east-west traffic through the ngfw in the hub.
 
 ### Architecture example around hub-spoke pattern
@@ -21,6 +21,10 @@ Options set are
 ### High Level Diagram - Development environment only
 
 <img width="1074" alt="Screenshot 2024-05-08 at 14 15 02" src="https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/assets/24765473/8ea5e033-5cc2-444c-a3a8-83da5652444d">
+
+#### Shared VPC
+
+<img width="1094" alt="Screenshot 2024-05-08 at 14 23 35" src="https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/assets/24765473/36904340-f73e-4cee-8b22-b77503bfcf00">
 
 
 ### High Level Diagram - All dev/nonprod/prod environments
