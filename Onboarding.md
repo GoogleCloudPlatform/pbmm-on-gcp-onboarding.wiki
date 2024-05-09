@@ -95,5 +95,10 @@ This branch is essentially still a clean TEF copy with some readme, service, IAM
 ### apply is complete - note terraform outputs
 
 
+
 ### Triage any groups creation errors
-###
+
+# Authentication
+## New PubSec login
+- 
+![image](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/assets/24765473/a22b9a6a-efde-4220-86d1-0c1777bcb3a9)
