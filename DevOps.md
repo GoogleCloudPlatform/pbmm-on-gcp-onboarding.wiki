@@ -412,6 +412,26 @@ retry fixes the API quota CONCURRENT_OPERATIONS_QUOTA_EXCEEDED issue - wait 60 m
 
 <img width="1072" alt="Screenshot 2024-04-16 at 16 20 57" src="https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/assets/24765473/ed89124f-bc2d-4f1e-bc90-6b837e30c148">
 
+## Running in an ubuntu container
+```
+docker run -it --rm --name ubuntu ubuntu:18.04 /bin/bash
+with persistence
+
+C:\wse_github\GoogleCloudPlatform\p6gen1\pbmm-on-gcp-onboarding\0-bootstrap>docker run -it --name ubuntu -v .:/bootstrap ubuntu
+:18.04 /bin/bash
+root@f65e48cd0e9c:/# ls boot
+root@f65e48cd0e9c:/# ls bootstrap
+Dockerfile                 backend.tf.local    modules                     terraform.exe
+README-GitHub.md           cb.tf               onprem.md                   terraform.tfvars
+README-GitLab.md           files               outputs.tf                  terraform_cloud.tf.example
+README-Jenkins.md          github.tf.example   outputs.tf.local            variables.tf
+README-Terraform-Cloud.md  gitlab.tf.example   provider.tf                 versions.tf
+README.md                  groups.tf           sa.tf
+backend.tf.cloud.example   jenkins.tf.example  scripts
+backend.tf.example         main.tf             terraform-local.tf.example
+
+```
+
 ## Simulation
 ### Simulate GKE zone Failures
 - https://cloud.google.com/kubernetes-engine/docs/tutorials/simulate-zone-failure
