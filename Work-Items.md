@@ -16,10 +16,14 @@ https://github.com/terraform-google-modules/terraform-example-foundation/issues/
 - Issue tracking https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/376 and https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/388 
 #### Done
 - hardcoding removal
+- - 
 - parameterization via single config file
+- - 
 - local terraform running
 - multi-tenant LZ (multi folder)
+- -
 - PBR script only example
+- -
 
 #### In progress
 - Automation
@@ -30,6 +34,7 @@ https://github.com/terraform-google-modules/terraform-example-foundation/issues/
 - 
 #### Not started yet - what fits in Phase 1 delivery
 - Fortigate integration - removal of existing transitive NVA's
+- -
 - PBR Terraform integration of script example
 - shared VPC subnet sharing at the individual level with services projects
 - NGFW connectivity via terraform
