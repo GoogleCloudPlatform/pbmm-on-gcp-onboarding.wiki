@@ -11,6 +11,43 @@ Review original list in
 https://github.com/terraform-google-modules/terraform-example-foundation/issues/1133
 https://github.com/terraform-google-modules/terraform-example-foundation/issues/1183
 
+see ongoing list of so far minor issues we can move on from 
+### Google Raised Issues
+- PR navigation https://github.com/terraform-google-modules/terraform-example-foundation/issues/1179
+- https://github.com/terraform-google-modules/terraform-example-foundation/issues/1135
+- https://github.com/terraform-google-modules/terraform-example-foundation/issues/1136
+- https://github.com/terraform-google-modules/terraform-example-foundation/issues/1137
+- https://github.com/terraform-google-modules/terraform-example-foundation/issues/1138
+- https://github.com/terraform-google-modules/terraform-example-foundation/issues/1139
+- https://github.com/terraform-google-modules/terraform-example-foundation/issues/1140
+- https://github.com/terraform-google-modules/terraform-example-foundation/issues/1141
+- https://github.com/terraform-google-modules/terraform-example-foundation/issues/1142
+- https://github.com/terraform-google-modules/terraform-example-foundation/issues/1143
+- https://github.com/terraform-google-modules/terraform-example-foundation/issues/1144
+- https://github.com/terraform-google-modules/terraform-example-foundation/issues/1145
+- https://github.com/terraform-google-modules/terraform-example-foundation/issues/1146
+- https://github.com/terraform-google-modules/terraform-example-foundation/issues/1147
+20240312
+- https://github.com/terraform-google-modules/terraform-example-foundation/issues/1149
+- upstream rebase and retest with changes since 20240306 including
+- https://github.com/terraform-google-modules/terraform-example-foundation/pull/1148/files
+- https://github.com/terraform-google-modules/terraform-example-foundation/issues/1150
+- https://github.com/terraform-google-modules/terraform-example-foundation/issues/1151
+- https://github.com/terraform-google-modules/terraform-example-foundation/issues/1161
+- https://github.com/terraform-google-modules/terraform-example-foundation/issues/1173
+- https://github.com/terraform-google-modules/terraform-example-foundation/issues/1176
+- https://github.com/terraform-google-modules/terraform-example-foundation/issues/1177
+- https://github.com/terraform-google-modules/terraform-example-foundation/issues/1178
+
+### Customer Raised Issues
+- https://github.com/terraform-google-modules/terraform-example-foundation/issues/1166
+- https://github.com/terraform-google-modules/terraform-example-foundation/issues/1167
+- https://github.com/terraform-google-modules/terraform-example-foundation/issues/1168
+- https://github.com/terraform-google-modules/terraform-example-foundation/issues/1169
+- https://github.com/terraform-google-modules/terraform-example-foundation/issues/1170
+- https://github.com/terraform-google-modules/terraform-example-foundation/issues/1172
+
+
 ### 20240508
 - DI wiki https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/Design-Issues
 - Issue tracking https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/376 and https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/388 
