@@ -439,6 +439,14 @@ To set your Cloud Platform project in this session use “gcloud config set proj
 Your home disk usage is at 99%.
 You can find suggestions to clear space at https://cloud.google.com/shell/docs/quotas-limits#clearing_disk_space.
 michael@cloudshell:~$ 
+
+michael@cloudshell:~$ df
+Filesystem                        1K-blocks      Used Available Use% Mounted on
+overlay                           119475748 104165480  15293884  88% /
+tmpfs                                 65536         0     65536   0% /dev
+/dev/sda1                         119475748 104165480  15293884  88% /root
+/dev/disk/by-id/google-home-part1   5018272   4523664    216132  96% /home
+/dev/root                           2019696   1214236    805460  61% /usr/lib/modules
 ```
 ## Simulation
 ### Simulate GKE zone Failures
