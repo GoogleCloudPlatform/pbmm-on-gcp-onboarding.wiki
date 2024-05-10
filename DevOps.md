@@ -432,6 +432,14 @@ backend.tf.example         main.tf             terraform-local.tf.example
 
 ```
 
+## Cloud Shell Drive Saturation
+```
+Welcome to Cloud Shell! Type "help" to get started.
+To set your Cloud Platform project in this session use “gcloud config set project [PROJECT_ID]”
+Your home disk usage is at 99%.
+You can find suggestions to clear space at https://cloud.google.com/shell/docs/quotas-limits#clearing_disk_space.
+michael@cloudshell:~$ 
+```
 ## Simulation
 ### Simulate GKE zone Failures
 - https://cloud.google.com/kubernetes-engine/docs/tutorials/simulate-zone-failure
