@@ -52,20 +52,25 @@ see ongoing list of so far minor issues we can move on from
 ### 20240508
 - DI wiki https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/Design-Issues
 - Issue tracking https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/376 and https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/388 
+
 #### Done
 - hardcoding removal
-- - 
+- - backport PR via https://github.com/terraform-google-modules/terraform-example-foundation/issues/1226
 - parameterization via single config file
-- - 
+- - PR pending - related to https://github.com/terraform-google-modules/terraform-example-foundation/issues/1225
 - local terraform running
+- - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/pull/384
+- - keep CB/CSR option https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/pull/423
 - multi-tenant LZ (multi folder)
-- -
+- - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/pull/385
 - PBR script only example
 - -
 
 #### In progress
 - Eliminate Hardcoding
 - - https://github.com/terraform-google-modules/terraform-example-foundation/issues/1226
+- - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/pull/393
+
 - Automation
 - - https://github.com/terraform-google-modules/terraform-example-foundation/issues/1225
 - 3-n-h-a-s architecture adjustment
@@ -74,6 +79,7 @@ see ongoing list of so far minor issues we can move on from
 - - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/421
 - ADO - manual repos for now with optional pipeline trigger, terraform image is hardcoded for now - 
 - - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/399
+- - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/pull/408
 - ADO - pipelines past 0-bootstrap - fully automated including dry-run - like or similar to CB https://console.cloud.google.com/cloud-build/builds;region=us-central1?referrer=search&project=prj-b-cicd-82vv&supportedpurview=project
 - Windows support
 - - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/429
