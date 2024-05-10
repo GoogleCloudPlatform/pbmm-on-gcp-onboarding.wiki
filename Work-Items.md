@@ -27,6 +27,7 @@ see ongoing list of so far minor issues we can move on from
 - https://github.com/terraform-google-modules/terraform-example-foundation/issues/1145
 - https://github.com/terraform-google-modules/terraform-example-foundation/issues/1146
 - https://github.com/terraform-google-modules/terraform-example-foundation/issues/1147
+
 20240312
 - https://github.com/terraform-google-modules/terraform-example-foundation/issues/1149
 - upstream rebase and retest with changes since 20240306 including
@@ -63,18 +64,28 @@ see ongoing list of so far minor issues we can move on from
 - -
 
 #### In progress
+- Eliminate Hardcoding
+- - https://github.com/terraform-google-modules/terraform-example-foundation/issues/1226
 - Automation
+- - https://github.com/terraform-google-modules/terraform-example-foundation/issues/1225
 - 3-n-h-a-s architecture adjustment
+- - 
 - keeping CB/CSR option along with new local TF and ADO options - currently switched via commenting but needs automation
+- - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/421
 - ADO - manual repos for now with optional pipeline trigger, terraform image is hardcoded for now - 
+- - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/399
 - ADO - pipelines past 0-bootstrap - fully automated including dry-run - like or similar to CB https://console.cloud.google.com/cloud-build/builds;region=us-central1?referrer=search&project=prj-b-cicd-82vv&supportedpurview=project
-- 
+- Windows support
+- - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/429
 #### Not started yet - what fits in Phase 1 delivery
 - Fortigate integration - removal of existing transitive NVA's
-- -
+- - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/389
 - PBR Terraform integration of script example
+- - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/373
 - shared VPC subnet sharing at the individual level with services projects
+- - 
 - NGFW connectivity via terraform
+- - 
 
 #### Not started yet - what is moved to Phase 2 delivery
 - 
