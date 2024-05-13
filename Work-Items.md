@@ -6,6 +6,7 @@ Tracking issue is [388](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboa
 ## PRs in queue for the terraform-example-foundation upstream repo
 - region hardcoding https://github.com/terraform-google-modules/terraform-example-foundation/pull/1181 for https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/405
 - 20240512: https://github.com/terraform-google-modules/terraform-example-foundation/pull/1230
+- 20240512: https://github.com/terraform-google-modules/terraform-example-foundation/pull/1232
 
 ## Full Run through the TEF
 - via TEF - https://github.com/terraform-google-modules/terraform-example-foundation/issues/1133
