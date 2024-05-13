@@ -98,7 +98,7 @@ see ongoing list of so far minor issues we can move on from
 - shared VPC subnet sharing at the individual level with services projects
 - - 
 - NGFW connectivity via terraform
-- - 
+- - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/396
 
 #### Not started yet - what is moved to Phase 2 delivery
 - 
