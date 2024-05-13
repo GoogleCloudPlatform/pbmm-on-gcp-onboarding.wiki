@@ -1,3 +1,7 @@
+# Rules of the Engagement
+- PR part 1 in PBMM
+- PR part 2 upsource to TEF part 1
+
 Tracking issue is [388](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/388) and [378](https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/376)
 
 ## PRs merged to the terraform-example-foundation upstream repo
