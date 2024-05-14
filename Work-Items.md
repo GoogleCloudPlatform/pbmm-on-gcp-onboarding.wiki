@@ -78,6 +78,7 @@ see ongoing list of so far minor issues we can move on from
 - -
 
 #### In progress
+- review https://github.com/terraform-google-modules/terraform-example-foundation/issues/1167#issuecomment-2109200432
 - Eliminate Hardcoding
 - - https://github.com/terraform-google-modules/terraform-example-foundation/issues/1226
 - - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/pull/393
