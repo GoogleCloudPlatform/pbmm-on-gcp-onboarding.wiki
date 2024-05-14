@@ -79,6 +79,9 @@ see ongoing list of so far minor issues we can move on from
 
 #### In progress
 - review https://github.com/terraform-google-modules/terraform-example-foundation/issues/1167#issuecomment-2109200432
+- example for example log-export 7.8 to 8.0
+
+https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/pull/435/files#diff-5e4a99cddb50050455194466ec2ed0f1b0e924d90cd91d65c999ab4da57a8664L86
 - Eliminate Hardcoding
 - - https://github.com/terraform-google-modules/terraform-example-foundation/issues/1226
 - - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/pull/393
