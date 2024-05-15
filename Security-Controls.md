@@ -6,6 +6,13 @@
 - see LZ V2 (managed clients only) https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/wiki/Security_Controls
 - see LZ V1 (deprecated TEF V1 version) - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/blob/main/z_2024_v020_pre_tef_v4/docs/google-cloud-security-controls.md
 
+## Security Alert Email examples
+### SSH key added to CSR
+- check ssm
+- reference https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/440
+<img width="1180" alt="Screenshot 2024-05-15 at 16 21 07" src="https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/assets/24765473/9c57d3ce-66c6-486f-b5f1-55abc5c4cd04">
+
+
 # Links
 - https://wiki.gccollab.ca/images/9/9d/Network_Security_Zoning_Reference_Architecture.pdf
 - slide 18/19 GoC profile 1-6 https://wiki.gccollab.ca/images/7/75/GC_Cloud_Connection_Patterns.pdf
