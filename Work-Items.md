@@ -105,7 +105,7 @@ https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/pull/435/files#dif
 - - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/373
 - shared VPC subnet sharing at the individual level with services projects
 - - 
-- NGFW connectivity via terraform
+- NGFW connectivity via terraform (later)
 - - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/396
 
 #### Not started yet - what is moved to Phase 2 delivery
