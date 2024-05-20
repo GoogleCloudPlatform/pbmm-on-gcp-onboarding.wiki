@@ -13,6 +13,8 @@ For example use different billing accounts across dev/prod/non-prod
 - ref: https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/396
 - Look at NCC but it is not available in the 2 nane regions yet.
 - https://cloud.google.com/network-connectivity/docs/network-connectivity-center/concepts/overview
+- Note: certain managed services like Dataproc will use up a peering connection under the hood
+- Note: PSA will implement the private connection as a peering connection
 ## DI4: 20240506: Default Route usage for NGFW / Fortigates
 - Discussion with Marian "apply_security_profile_group transparently intercepts the traffic and sends it to the configured firewall endpoint for Layer 7 inspection."
 - https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/compute_network_firewall_policy_rule
@@ -27,6 +29,7 @@ There are several access methods partitioned by API or VPC access internal and e
 ### VPC: Private Service Connect - Endpoints and Backends
 ### VPC: Service Connection Policies
 ### VPC: Private Service Access
+- PSA will be implemented as a peering connection - using up one of the 25 quota - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki/Design-Issues#di4-20240506-25-peering-limit
 ### VPC: Serverless VPC Access
 - https://cloud.google.com/vpc/docs/serverless-vpc-access
 
