@@ -1,5 +1,8 @@
 # Design Issues
 ## DI0: Quota Requests and Viewing
+- billing - 5 default - need 55
+- project - 20 default - need 55
+- VPCs per project - 8
 ## DI1: 20240410: Shared VPC
 - https://cloud.google.com/vpc/docs/shared-vpc
 ## DI2: 20240410: tfvars config for distributing billing across projects/environments
