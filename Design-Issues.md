@@ -15,3 +15,15 @@ For example use different billing accounts across dev/prod/non-prod
 - https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/compute_network_firewall_policy_rule
 - https://cloud.google.com/firewall/docs/firewall-policies-rule-details
 - https://registry.terraform.io/providers/hashicorp/google/5.22.0/docs/resources/network_security_security_profile_group
+
+## DI5: Private GCP Access - 6 Scenarios
+There are several access methods partitioned by API or VPC access internal and external to GCP like PGA, PSC and PSA - here we detail each scenario and requirement
+- https://cloud.google.com/vpc/docs/private-access-options#connect-google-apis
+### Google APIs: Private Google Access
+### Google APIs: Private Service Connect - Endpoints and Backends
+### VPC: Private Service Connect - Endpoints and Backends
+### VPC: Service Connection Policies
+### VPC: Private Service Access
+### VPC: Serverless VPC Access
+- https://cloud.google.com/vpc/docs/serverless-vpc-access
+
