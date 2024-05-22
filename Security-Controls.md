@@ -5,6 +5,7 @@
 
 - see LZ V2 (managed clients only) https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/wiki/Security_Controls
 - see LZ V1 (deprecated TEF V1 version) - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/blob/main/z_2024_v020_pre_tef_v4/docs/google-cloud-security-controls.md
+- specifically this set of 66 controls https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/blob/main/z_2024_v020_pre_tef_v4/docs/google-cloud-security-controls.md#mandatory-security-controls-list
 
 ## Security Alert Email examples
 ### SSH key added to CSR
