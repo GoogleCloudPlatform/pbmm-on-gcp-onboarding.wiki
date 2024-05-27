@@ -178,7 +178,21 @@ see work in https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues
 - Get an ADO account
 - - https://learn.microsoft.com/en-us/azure/devops/organizations/billing/overview?view=azure-devops
 
+#### ADO SSH key
+- https://learn.microsoft.com/en-us/azure/devops/repos/git/use-ssh-keys-to-authenticate?view=azure-devops
 
+```
+# on mac
+ssh-keygen -t rsa -b 4096 -C "mic..yz" 
+michaelobrien@mbp7 pbmm-on-gcp-onboarding % cp ado_olxyz.* ~/keys 
+michaelobrien@mbp7 pbmm-on-gcp-onboarding % cp ado_olxyz ~/keys       
+michaelobrien@mbp7 pbmm-on-gcp-onboarding % chmod 400 ~/keys/ado_olxyz
+michaelobrien@mbp7 pbmm-on-gcp-onboarding % ssh-add ~/keys/ado_olxyz
+Identity added: /Users/michaelobrien/keys/ado_olxyz (michael@obrienlabs.xyz)
+michaelobrien@mbp7 pbmm-on-gcp-onboarding % cat ~/keys/ado_olxyz.pub 
+
+paste to https://dev.azure.com/obrienlabsxyz/_usersSettings/keys
+```
 ## Upstream Repository Sync
 - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/387
 
