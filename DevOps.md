@@ -193,6 +193,9 @@ michaelobrien@mbp7 pbmm-on-gcp-onboarding % cat ~/keys/ado_olxyz.pub
 
 paste to https://dev.azure.com/obrienlabsxyz/_usersSettings/keys
 ```
+<img width="1629" alt="Screenshot 2024-05-27 at 12 14 08" src="https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/assets/24765473/93a35fd1-f4b6-475c-899a-2db1f47044a7">
+
+
 ## Upstream Repository Sync
 - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/387
 
