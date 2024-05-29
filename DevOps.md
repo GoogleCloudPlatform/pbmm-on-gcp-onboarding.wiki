@@ -273,6 +273,8 @@ To https://dev.azure.com/obrienlabsxyz/pbmm-on-gcp-onboarding/_git/pbmm-on-gcp-o
 
 ### Authenticate a Local cloud shell
 #### Initial state = service account impersonation for different org
+- Service Account Impersonation between orgs is detailed in https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/449
+
 On mac
 ```
 michaelobrien@mbp7 pbmm-on-gcp-onboarding % gcloud config list
