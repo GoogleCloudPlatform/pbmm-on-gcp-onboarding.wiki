@@ -1,5 +1,5 @@
 # Onboarding
-For general GCP organization/quota/cloud-identity onboarding see https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/wiki/Onboarding
+For general GCP organization/quota/cloud-identity onboarding see https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/wiki/Onboarding or https://github.com/ObrienlabsDev/blog/blob/main/google-cloud-onboarding.md
 - A new GCP day0 organization creation walkthrough is in https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/296
 - see the types of workspace or cloud identity step for the new org - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/blob/main/z_2024_v020_pre_tef_v4/docs/google-cloud-onboarding.md
 - the most relevant scenario is 3rd party domain and email account below
